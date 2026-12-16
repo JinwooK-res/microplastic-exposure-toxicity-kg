@@ -43,3 +43,17 @@ The minimal RDF export is a demonstration vocabulary with stable fixture identif
 Size-range overlap is a provisional rule; it does not quantify distribution similarity. Matching route or particle characteristics does not establish dosimetric, biological or causal equivalence. No study-quality criteria, dose-response relationship, exposure weighting, or quantitative risk assessment are implemented.
 
 Replace fixtures with traceable published data, confirm schema and taxonomy, harmonize size and shape fields, record study-level provenance, formalize ontology and SHACL constraints, and conduct robustness/sensitivity analysis before making any scientific claims.
+
+## v0.2 — published exposure layer
+
+The default view now contains real food-category aggregate estimates transcribed from **Pham DT, Kim J, et al. (2023), Environmental Pollution 322:121153**, DOI [10.1016/j.envpol.2023.121153](https://doi.org/10.1016/j.envpol.2023.121153). [Author-lab PDF](https://eco.korea.ac.kr/wp-content/uploads/2023/03/2023-04-EP-MPs_analysis_exposure.pdf).
+
+- Table 1: 13 categories, deterministic means (particles/week and grams/week).
+- Table 2: 13 categories, Monte Carlo means and category-specific 95th percentiles.
+- Sections 3.5.3: full aggregate mean estimates of 219.8 particles/week and 139.9 µg/week (deterministic), and 385.8 particles/week and 305.6 µg/week (Monte Carlo).
+- Sections 2.5.3 and 3.5.3: ten calculation categories from eight measured food types plus three literature-derived categories (fish, shellfish, water).
+- Section 3.4: polymer and size distributions are separately aggregated. They cannot be joined into joint particle-level observations.
+
+Row values are transcribed from the tables rather than narrative text, which has slight inconsistencies (e.g., deterministic soy sauce). Full-scope totals use reported text means; partial-scope sums use rounded table rows and are flagged approximate. No aggregation of individual-category 95th percentiles is performed.
+
+The actual data are **food-category exposure estimates, not measured individual-particle records or measured human doses**. The published view exposes aggregate JSON/RDF with article DOI and table provenance; no synthetic links or scientific toxicity coverage claims are included. A CSV header template specifies the next particle-level evidence inputs and is empty by design. The matching demo remains separate and explicitly synthetic.
