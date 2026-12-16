@@ -1,0 +1,36 @@
+@prefix mp: <https://example.org/mp-evidence/vocab/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+mp: a owl:Ontology ; rdfs:comment "Provisional research vocabulary; no external ontology equivalence asserted." .
+mp:ToxicityEvidenceRecord a rdfs:Class ; rdfs:subClassOf prov:Entity ; rdfs:comment "One ToMEx app source row, not necessarily an independent experimental arm." .
+mp:ToxicityStudy a rdfs:Class .
+mp:ExposureStudy a rdfs:Class .
+mp:SourceSnapshot a rdfs:Class ; rdfs:subClassOf prov:Entity .
+mp:PolymerGroup a rdfs:Class ; rdfs:comment "Grouping category; UNMAPPED is not a chemical identity." .
+mp:Polymer a rdfs:Class ; rdfs:subClassOf mp:PolymerGroup .
+mp:Shape a rdfs:Class .
+mp:RouteScope a rdfs:Class .
+mp:FoodCategory a rdfs:Class .
+mp:PublishedExposureEstimate a rdfs:Class ; rdfs:comment "Published food-category estimate, not a jointly characterized particle." .
+mp:SyntheticJointProfile a rdfs:Class ; rdfs:comment "Fictional profile used solely for method testing." .
+mp:ScreeningRuleset a rdfs:Class .
+mp:MatchAssessment a rdfs:Class ; rdfs:comment "Candidate selection under explicit screening rules, not causal or clinical evidence." .
+mp:reportedBy a rdf:Property ; rdfs:domain mp:ToxicityEvidenceRecord ; rdfs:range mp:ToxicityStudy .
+mp:sourceRow a rdf:Property ; rdfs:domain mp:ToxicityEvidenceRecord ; rdfs:range xsd:integer .
+mp:polymerGroup a rdf:Property ; rdfs:range mp:PolymerGroup .
+mp:hasPolymer a rdf:Property ; rdfs:range mp:Polymer .
+mp:hasShape a rdf:Property ; rdfs:range mp:Shape .
+mp:routeScope a rdf:Property ; rdfs:range mp:RouteScope .
+mp:representativeLengthUm a rdf:Property ; rdfs:range xsd:double .
+mp:foodCategory a rdf:Property ; rdfs:domain mp:PublishedExposureEstimate ; rdfs:range mp:FoodCategory .
+mp:numberPerPersonWeek a rdf:Property ; rdfs:domain mp:PublishedExposureEstimate ; rdfs:range xsd:double .
+mp:massGPerPersonWeek a rdf:Property ; rdfs:domain mp:PublishedExposureEstimate ; rdfs:range xsd:double .
+mp:method a rdf:Property ; rdfs:domain mp:PublishedExposureEstimate .
+mp:assessesProfile a rdf:Property ; rdfs:domain mp:MatchAssessment ; rdfs:range mp:SyntheticJointProfile .
+mp:usesRuleset a rdf:Property ; rdfs:domain mp:MatchAssessment ; rdfs:range mp:ScreeningRuleset .
+mp:candidateEvidence a rdf:Property ; rdfs:domain mp:MatchAssessment ; rdfs:range mp:ToxicityEvidenceRecord ;
+  rdfs:comment "Candidate under rules only; not a toxicity or health risk assertion." .
