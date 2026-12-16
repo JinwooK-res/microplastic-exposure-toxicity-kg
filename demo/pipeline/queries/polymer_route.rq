@@ -1,0 +1,8 @@
+PREFIX mp: <https://example.org/mp-evidence/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT DISTINCT ?record ?study ?polymer ?route WHERE {
+  ?record rdf:type mp:ToxicityEvidenceRecord .
+  ?record mp:reportedBy ?study .
+  ?record mp:polymerGroup ?polymer .
+  ?record mp:routeScope ?route .
+}
