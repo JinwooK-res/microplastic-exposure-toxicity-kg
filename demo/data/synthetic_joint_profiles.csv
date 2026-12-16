@@ -1,0 +1,8 @@
+profile_id,scenario_id,grain,food_category,polymer,size_low_um,size_high_um,shape,target_route,weight_particles_week,weight_ug_week,source_doi,source_locator,qa_status
+S01,fictional-diet-v1,synthetic_joint_profile,Illustrative seaweed,PE,70,90,sphere,food,30,12,,synthetic fixture S01,fixture
+S02,fictional-diet-v1,synthetic_joint_profile,Illustrative fish,PP,90,120,fragment,food,20,15,,synthetic fixture S02,fixture
+S03,fictional-diet-v1,synthetic_joint_profile,Illustrative beverage,PS,0.4,0.6,sphere,water,15,0.02,,synthetic fixture S03,fixture
+S04,fictional-diet-v1,synthetic_joint_profile,Illustrative snack,PET,150,220,fragment,food,15,25,,synthetic fixture S04,fixture
+S05,fictional-diet-v1,synthetic_joint_profile,Illustrative salt,PE,12,20,fragment,food,10,1,,synthetic fixture S05,fixture
+S06,fictional-diet-v1,synthetic_joint_profile,Illustrative beverage,PS,30,70,,water,5,5,,synthetic fixture S06,fixture
+S07,fictional-diet-v1,synthetic_joint_profile,Illustrative grain,,40,60,fragment,food,5,10,,synthetic fixture S07,fixture
