@@ -7,13 +7,13 @@
 <title>Microplastic Evidence Explorer</title>
 <style>
 :root{--ink:#142d3b;--muted:#5b6e7a;--line:#dae4e9;--bg:#f1f6f7;--panel:#fff;--teal:#0c786e;--light:#e6f4f0;--amber:#9c580c;--amberbg:#fff3da;--navy:#12384b;--red:#a94e39;--radius:14px}*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.55}button,select{font:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #44a9b7;outline-offset:3px}header{background:#fff;border-bottom:1px solid var(--line)}.top{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:15px 24px;gap:12px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;letter-spacing:-.025em}.mark{width:30px;height:30px;background:var(--navy);border-radius:8px;display:grid;place-items:center;color:white}.version{font-size:13px;color:var(--muted);font-weight:600}.wrap{max-width:1240px;margin:auto;padding:24px}.hero{color:#fff;background:linear-gradient(125deg,#12384b,#125b64);padding:28px 30px;border-radius:var(--radius);display:grid;grid-template-columns:1fr minmax(190px,240px);gap:26px;align-items:center}.hero h1{font-size:clamp(27px,4vw,41px);letter-spacing:-.04em;line-height:1.12;margin:0 0 14px}.hero p{color:#d7edf0;margin:0;max-width:800px}.hero .aside{border-left:1px solid #ffffff47;padding-left:24px;font-size:14px;color:#d7edf0}.hero .aside strong{display:block;font-size:18px;color:white;margin-bottom:5px}.notice{background:var(--amberbg);color:#734812;padding:12px 15px;border:1px solid #e8d7ac;border-radius:10px;margin:16px 0;font-size:14px;display:flex;align-items:flex-start;gap:10px}.notice b{color:#754509}.filterbar{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:22px 0 14px}.field{display:flex;flex-direction:column;gap:4px;min-width:160px}.field label{font-size:14px;font-weight:650}.field select{height:42px;color:var(--ink);background:white;border:1px solid #b9cbd1;border-radius:8px;padding:0 34px 0 10px;max-width:100%;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%235b6e7a' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center}.btn{border:1px solid var(--teal);background:#fff;color:var(--teal);font-weight:700;border-radius:8px;padding:9px 14px;min-height:42px;white-space:nowrap}.btn.primary{background:var(--teal);color:white}.btn:hover{background:#e2f4ef}.btn.primary:hover{background:#075f57}.spacer{flex:1}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 18px}.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 1px 2px #12384b09}.card{padding:15px 17px;min-height:100px;text-align:left;color:var(--ink)}.card .lbl{color:var(--muted);font-size:14px;font-weight:600}.card .value{display:block;font-weight:800;letter-spacing:-.04em;font-size:31px;line-height:1.2;margin-top:8px}.card .sub{display:block;color:var(--muted);font-size:13px;margin-top:6px}.grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:18px;margin:18px 0}.panel{padding:19px;min-width:0}.panel h2{font-size:19px;letter-spacing:-.025em;margin:0 0 5px;line-height:1.3}.subtext{font-size:14px;color:var(--muted);margin:0 0 15px}.levels{display:grid;gap:9px}.level{display:block;text-align:left;background:#f5f8f9;border:1px solid #e0e8ec;border-radius:9px;padding:11px 12px;width:100%;color:var(--ink)}.level.active{background:#ecf7f2;border-color:var(--teal);outline:1px solid var(--teal)}.level-head{display:flex;gap:10px;justify-content:space-between;font-size:14px;font-weight:700;margin-bottom:7px}.level-num{color:var(--teal);font-weight:800;white-space:nowrap}.track{height:9px;border-radius:6px;background:#dce5e8;overflow:hidden}.fill{height:100%;background:#0d8577;border-radius:6px;transition:width .2s}.level.active .fill{background:#075c52}.unit{color:var(--muted);font-size:13px;margin-top:12px}.graphArea{min-height:230px;display:grid;align-items:center}.graph{width:100%;height:auto;max-height:255px}.graph text{font:600 13px system-ui;fill:var(--ink)}.graph .small{font-size:11px;fill:var(--muted);font-weight:500}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);align-items:center;margin-top:9px}.dot{height:9px;width:9px;display:inline-block;border-radius:50%;margin-right:5px;vertical-align:middle}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:9px}.data-table{border-collapse:collapse;width:100%;min-width:710px;font-size:14px}.data-table th{text-align:left;background:#f0f5f6;color:var(--muted);padding:12px 13px;font-size:13px;font-weight:700;white-space:nowrap}.data-table td{padding:12px 13px;border-top:1px solid var(--line);vertical-align:middle}.data-table tr.selected{background:#e7f5f0}.data-table tbody tr:hover{background:#f0f8f6}.rowlink{background:none;border:0;color:var(--teal);font-weight:750;text-decoration:underline;text-underline-offset:3px;padding:0;display:block;text-align:left}.chip{display:inline-block;border-radius:6px;padding:3px 7px;font-size:13px;font-weight:700;white-space:nowrap}.chip.yes{background:var(--light);color:#00695c}.chip.no{background:#fbece2;color:#974927}.chip.unknown{background:#edf1f3;color:#4e626e}.profile{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:18px;margin-top:16px}.profilebox{border:1px solid var(--line);border-radius:10px;background:#f8fafb;padding:14px;min-width:0}.profilebox h3{font-size:15px;margin:0 0 8px}.props{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 10px;font-size:14px}.props dt{color:var(--muted)}.props dd{margin:0;overflow-wrap:anywhere;font-weight:600}.evidence-item{border-bottom:1px solid var(--line);padding:9px 0;font-size:14px}.evidence-item:last-child{border-bottom:0}.evidence-item b{display:block}.evidence-item p{color:var(--muted);font-size:13px;margin:3px 0}.empty{background:#fff6e8;border:1px solid #e9d8b6;color:#785019;border-radius:8px;padding:12px;font-size:14px}.details{margin-top:18px}.details summary{cursor:pointer;font-weight:750;color:var(--teal);font-size:15px}.details ul{color:var(--muted);margin:9px 0;padding-left:20px}.details li{margin:5px 0}.method{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.method .panel{font-size:14px}.method p{margin:7px 0;color:var(--muted)}footer{max-width:1240px;margin:auto;padding:0 24px 30px;color:var(--muted);display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;font-size:13px}footer a{color:var(--teal)}@media(max-width:760px){.wrap{padding:15px}.top{padding:13px 15px}.hero{padding:20px;grid-template-columns:1fr;gap:16px}.hero .aside{border-left:0;border-top:1px solid #ffffff47;padding:12px 0 0}.cards{grid-template-columns:repeat(2,1fr)}.grid,.profile,.method{grid-template-columns:1fr}.field{flex:1;min-width:140px}.spacer{display:none}.filterbar .btn{flex:1}.panel{padding:15px}.level-head{font-size:13px}.card{padding:13px}.card .value{font-size:27px}.version{font-size:11px}.brand{font-size:13px}}
-[hidden]{display:none!important}.viewnav{display:flex;gap:8px;border-bottom:1px solid var(--line);padding:0 0 9px;margin:18px 0;flex-wrap:wrap}.tab{background:none;color:var(--muted);border:1px solid transparent;border-radius:8px;padding:10px 13px;font-weight:750;font-size:15px}.tab.active{background:#e1f2ed;color:var(--teal);border-color:#9fcbbf}.synthetic-tag{color:#8c550a;background:#fff0d4;border-radius:4px;padding:2px 4px;font-size:12px;margin-left:5px}.source-banner{border:1px solid #b7d7ce;border-radius:11px;background:#e8f4ee;padding:12px 15px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.source-banner p{margin:2px 0 0;color:#4e6865;font-size:13px}.source-banner a,.method a{color:var(--teal);font-weight:700;text-underline-offset:3px}.pub-bars{display:grid;gap:10px;margin-top:15px}.pub-bar{display:grid;grid-template-columns:105px 1fr 62px;gap:8px;align-items:center;font-size:13px}.pub-bar b{text-align:right;font-variant-numeric:tabular-nums}.pub-bar .track{height:11px}.lit-bar{background:#4c84a9}.readiness{display:grid;gap:4px}.readiness>div{padding:10px 0;display:flex;justify-content:space-between;gap:10px;align-items:start;border-bottom:1px solid var(--line);font-size:14px}.readiness b{font-weight:600}.pub-insight{padding:13px;margin:16px 0;background:#f1f5f6;border-radius:10px;border:1px solid var(--line);font-size:14px}.pub-insight p{margin:5px 0 0;color:var(--muted)}@media(max-width:760px){.viewnav .tab{flex:1;font-size:13px;padding:8px}.pub-bar{grid-template-columns:95px 1fr 55px;font-size:12px}.readiness>div{font-size:13px}}</style>
+[hidden]{display:none!important}.viewnav{display:flex;gap:8px;border-bottom:1px solid var(--line);padding:0 0 9px;margin:18px 0;flex-wrap:wrap}.tab{background:none;color:var(--muted);border:1px solid transparent;border-radius:8px;padding:10px 13px;font-weight:750;font-size:15px}.tab.active{background:#e1f2ed;color:var(--teal);border-color:#9fcbbf}.synthetic-tag{color:#8c550a;background:#fff0d4;border-radius:4px;padding:2px 4px;font-size:12px;margin-left:5px}.source-banner{border:1px solid #b7d7ce;border-radius:11px;background:#e8f4ee;padding:12px 15px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.source-banner p{margin:2px 0 0;color:#4e6865;font-size:13px}.source-banner a,.method a{color:var(--teal);font-weight:700;text-underline-offset:3px}.pub-bars{display:grid;gap:10px;margin-top:15px}.pub-bar{display:grid;grid-template-columns:105px 1fr 62px;gap:8px;align-items:center;font-size:13px}.pub-bar b{text-align:right;font-variant-numeric:tabular-nums}.pub-bar .track{height:11px}.lit-bar{background:#4c84a9}.readiness{display:grid;gap:4px}.readiness>div{padding:10px 0;display:flex;justify-content:space-between;gap:10px;align-items:start;border-bottom:1px solid var(--line);font-size:14px}.readiness b{font-weight:600}.pub-insight{padding:13px;margin:16px 0;background:#f1f5f6;border-radius:10px;border:1px solid var(--line);font-size:14px}.pub-insight p{margin:5px 0 0;color:var(--muted)}@media(max-width:760px){.viewnav .tab{flex:1;font-size:13px;padding:8px}.pub-bar{grid-template-columns:95px 1fr 55px;font-size:12px}.readiness>div{font-size:13px}}.tox-compact{min-width:0}.tox-compact td,.tox-compact th{padding:10px}.pipeline-progress{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:15px 0}.pipeline-progress>div{background:#f5f8f9;border:1px solid var(--line);border-radius:10px;padding:12px}.pipeline-progress b{display:block;margin-top:10px;font-size:15px}.pipeline-progress p{font-size:13px;color:var(--muted);margin:5px 0}.pipeline-progress .chip{font-size:12px}.pub-bar span{overflow-wrap:anywhere}@media(max-width:760px){.pipeline-progress{grid-template-columns:1fr 1fr}.tox-compact{min-width:0}.tox-compact td,.tox-compact th{font-size:12px;padding:8px}}</style>
 </head>
 <body>
-<header><div class="top"><div class="brand"><div class="mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 5L18 7 15 19 6 5 3 15 15 19"/><circle fill="#12384b" cx="6" cy="5" r="2.4"/><circle fill="#12384b" cx="18" cy="7" r="2.4"/><circle fill="#12384b" cx="15" cy="19" r="2.4"/><circle fill="#12384b" cx="3" cy="15" r="2.4"/></svg></div>Microplastic Evidence Explorer</div><span class="version">Research prototype · v0.2</span></div></header>
+<header><div class="top"><div class="brand"><div class="mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 5L18 7 15 19 6 5 3 15 15 19"/><circle fill="#12384b" cx="6" cy="5" r="2.4"/><circle fill="#12384b" cx="18" cy="7" r="2.4"/><circle fill="#12384b" cx="15" cy="19" r="2.4"/><circle fill="#12384b" cx="3" cy="15" r="2.4"/></svg></div>Microplastic Evidence Explorer</div><span class="version">Research prototype · v0.3</span></div></header>
 <main class="wrap">
-<section class="hero"><div><h1>From exposure profiles<br>to toxicological evidence</h1><p>Explore published food-category exposure estimates and test a method for linking particle-level occurrence to toxicological evidence.</p></div><div class="aside"><strong>Evidence coverage</strong>Assess representation, not toxicity magnitude or human health risk.</div></section>
-<nav class="viewnav" aria-label="Research views"><button class="tab active" id="publishedTab" aria-pressed="true">Published exposure data</button><button class="tab" id="demoTab" aria-pressed="false">Evidence-matching demo <span class="synthetic-tag">Synthetic</span></button></nav>
+<section class="hero"><div><h1>From exposure profiles<br>to toxicological evidence</h1><p>Explore published dietary exposure estimates, curated human-health toxicity evidence, and a transparent method for future particle-level evidence linkage.</p></div><div class="aside"><strong>Evidence coverage</strong>Assess representation, not toxicity magnitude or human health risk.</div></section>
+<nav class="viewnav" aria-label="Research views"><button class="tab active" id="publishedTab" aria-pressed="true">Published exposure data</button><button class="tab" id="toxicityTab" aria-pressed="false">ToMEx toxicity evidence</button><button class="tab" id="demoTab" aria-pressed="false">Evidence-matching demo <span class="synthetic-tag">Synthetic</span></button></nav>
 <div id="published-view">
 <div class="source-banner"><div><strong>Peer-reviewed study · Pham, Kim et al. (2023)</strong><p>Environmental Pollution, 322, 121153 · Tables 1 &amp; 2, Sections 3.4–3.5.3</p></div><a href="https://doi.org/10.1016/j.envpol.2023.121153" target="_blank" rel="noreferrer">Open publication</a></div>
 <div class="filterbar">
@@ -36,6 +36,29 @@
 <section class="panel"><h2>Published exposure records</h2><p class="subtext" id="pubTableCaption"></p><div class="table-wrap"><table class="data-table"><thead id="pubHead"></thead><tbody id="pubRows"></tbody></table></div><details class="details"><summary>Provenance and interpretation</summary><ul><li>All values in this view are taken from the published paper, not the synthetic model. Mean exposure estimates are not directly measured human body burdens.</li><li>Ten calculation categories represent eight measured food types; fish, shellfish and water are based on literature inputs. All estimates use dietary consumption assumptions for Korea.</li><li>Tables 1 and 2 report rounded category values. Full-scope cards use the aggregate means reported in Sections 3.5.3. Filtered-scope cards sum rounded category means, and are labelled approximate. Percentiles are never added across categories.</li><li>Mass values are converted to micrograms from grams as printed in the tables; the study's mass estimation assumes spherical particles and density 0.98 g/mL. The study's scope is 20–1000 µm.</li><li>Table 1 is authoritative for the displayed deterministic rows, including soy sauce and honey where narrative text differs slightly. No results are mixed with the prior calculator inputs.</li></ul></details></section>
 <div class="method"><section class="panel"><h2>Data source</h2><p>Pham DT, Kim J, et al. (2023). Analysis of microplastics in various foods and assessment of aggregate human exposure via food consumption in Korea.</p><p><a href="https://eco.korea.ac.kr/wp-content/uploads/2023/03/2023-04-EP-MPs_analysis_exposure.pdf" target="_blank" rel="noreferrer">Full article · Korea University</a></p></section><section class="panel"><h2>Required next inputs</h2><p>Original per-particle rows linked to sample IDs, particle chemistry, size, shape and analytical quality; plus independently curated experiment records with provenance, route and test particle characteristics.</p><button class="btn" id="templateCsv">Download particle-data schema template</button></section></div>
 </div>
+<div id="toxicity-view" hidden>
+<div class="source-banner"><div><strong>ToMEx 2.0 · Human Health</strong><p>Actual pinned search dataset · Hampton et al. (2025) · 7,499 records / 78 DOI</p></div><a href="https://doi.org/10.1186/s43591-025-00145-6" target="_blank" rel="noreferrer">Open database publication</a></div>
+<div class="notice" role="note"><span aria-hidden="true">⚠</span><span><b>Exploratory candidate screening, not evidence coverage.</b> The food study reports broad PE, PP and PET occurrence and a 20–1000 µm assessment window. It does not provide joint particle-level data here. No real exposure-toxicity matches or risk estimates are claimed.</span></div>
+<div class="cards" id="toxMetrics" aria-live="polite"></div>
+<div class="grid">
+<section class="panel"><h2>Progressive candidate screening</h2><p class="subtext">Each stage retains all criteria above it; counts are source rows and distinct DOI, not independent experiments.</p><div id="toxLevels" class="levels"></div><p class="unit">Bar length = fraction of the original 7,499 source rows. Select a step to examine the retained PE/PP/PET candidate records.</p></section>
+<section class="panel"><h2>Selected-stage evidence</h2><p class="subtext" id="toxStageCaption"></p><div class="table-wrap"><table class="data-table tox-compact"><thead><tr><th>Polymer</th><th>Records</th><th>Distinct DOI</th></tr></thead><tbody id="toxPolyRows"></tbody></table></div>
+<div class="pub-insight"><b>Quality and relevance are different questions.</b><p>The final screen combines three ToMEx red-criteria Pass flags. It does not validate biological relevance, dose comparability or causal effects. Records in one DOI can be dependent.</p></div>
+<p class="subtext">A zero count means no row with that code in the selected snapshot and filter—not absence from the entire scientific literature.</p>
+<button id="toxExport" class="btn primary">Export screening summary</button></section>
+</div>
+<div class="grid">
+<section class="panel"><h2>Polymer distribution in ToMEx</h2><p class="subtext">All rows, including repeated endpoints and dose conditions.</p><div id="toxBars" class="pub-bars"></div></section>
+<section class="panel"><h2>Data quality and granularity</h2><p class="subtext">Report missingness and source hierarchy before matching.</p><div id="toxQuality" class="readiness"></div><div class="pub-insight"><b>Record identity must be reviewed.</b><p>Identical app rows are retained. They may be duplicates or observations whose source metadata was collapsed.</p></div></section>
+</div>
+<section class="panel"><h2>Research integration pipeline</h2><p class="subtext">Reproducible acquisition and normalization are operational; true particle-level linkage remains a research step.</p><div class="pipeline-progress">
+<div><span class="chip yes">Implemented</span><b>Acquire / verify</b><p>Pin source Git blob and SHA-256. Read all 111 fields.</p></div>
+<div><span class="chip yes">Implemented</span><b>Normalize / store locally</b><p>Traceable study DOI, source-row identity, particle attributes and quality flags.</p></div>
+<div><span class="chip yes">Implemented</span><b>Candidate screening</b><p>Retain nested records and unique DOI counts; export aggregate statistics only.</p></div>
+<div><span class="chip unknown">Planned</span><b>Real occurrence linkage</b><p>Acquire jointly characterized food particles; audit matching rules and source context.</p></div>
+<div><span class="chip unknown">Planned</span><b>Validation / publication</b><p>Versioned ontology, SHACL, manual adjudication, sensitivity and query-parity analysis.</p></div>
+</div><p class="subtext">Source raw data and local record-level SQLite output are not redistributed. See the <a href="https://github.com/JinwooK-res/microplastic-exposure-toxicity-kg/tree/demo/evidence-explorer/demo/pipeline" target="_blank" rel="noreferrer">reproducible pipeline and proposed protocol</a>, and the <a href="https://github.com/SCCWRP/ToMEx_HumanHealth/blob/main/human_search_tomex2.RDS" target="_blank" rel="noreferrer">source RDS</a>.</p></section>
+</div>
 <div id="demo-view" hidden>
 <div class="notice" role="note"><span aria-hidden="true">⚠</span><span><b>SIMULATED DATA ONLY.</b> All occurrence records and experiments are fictional fixtures, designed solely to demonstrate the matching workflow. No scientific inference is supported by these values.</span></div>
 <section aria-label="Filters" class="filterbar">
@@ -54,6 +77,416 @@
 </div>
 </main>
 <footer><span>Jinwoo Kim · Personal research prototype</span><a href="https://github.com/JinwooK-res/microplastic-exposure-toxicity-kg">Research repository</a></footer>
+<script id="tox-data">
+const TOMEX = {
+  "snapshot": {
+    "id": "tomex2-search-9a368e96e557",
+    "blob_sha": "9a368e96e5575d4657a3b771b5bacb2b5540744c",
+    "sha256": "b260ba97ec960fea5e905279425b99b75ae2e713597c85220464d0a572617a62",
+    "source_url": "https://github.com/SCCWRP/ToMEx_HumanHealth/blob/main/human_search_tomex2.RDS",
+    "paper_doi": "10.1186/s43591-025-00145-6",
+    "row_count": 7499,
+    "field_count": 111,
+    "distinct_doi": 78
+  },
+  "grain": "One ToMEx app evidence row; not an independent experiment or study",
+  "screening_scope": "Provisional candidate search only; no food-particle matching; no risk or effect inference",
+  "quality_note": "Three source red criteria Pass flags are combined only as a screening proxy; not independent study validation or suitability for a regulatory threshold",
+  "rows_identical_to_another": 592,
+  "duplicates_policy": "Retain; a full-row duplicate need not establish duplicate scientific observation",
+  "missing": {
+    "polymer_code": 6,
+    "shape_code": 411,
+    "length_um": 33
+  },
+  "by_polymer": [
+    {
+      "label": "PS",
+      "records": 5823,
+      "doi": 66
+    },
+    {
+      "label": "PP",
+      "records": 776,
+      "doi": 5
+    },
+    {
+      "label": "PE",
+      "records": 602,
+      "doi": 7
+    },
+    {
+      "label": "PVC",
+      "records": 136,
+      "doi": 4
+    },
+    {
+      "label": "PMMA",
+      "records": 91,
+      "doi": 3
+    },
+    {
+      "label": "PA",
+      "records": 50,
+      "doi": 2
+    },
+    {
+      "label": "PU",
+      "records": 10,
+      "doi": 1
+    },
+    {
+      "label": "Not reported / unmapped",
+      "records": 6,
+      "doi": 1
+    },
+    {
+      "label": "TR",
+      "records": 5,
+      "doi": 1
+    }
+  ],
+  "by_shape": [
+    {
+      "label": "sphere",
+      "records": 5701,
+      "doi": 59
+    },
+    {
+      "label": "fragment",
+      "records": 1387,
+      "doi": 10
+    },
+    {
+      "label": "Not reported / unmapped",
+      "records": 411,
+      "doi": 10
+    }
+  ],
+  "by_model": [
+    {
+      "label": "In Vivo",
+      "records": 4579,
+      "doi": 37
+    },
+    {
+      "label": "In Vitro",
+      "records": 2920,
+      "doi": 53
+    }
+  ],
+  "by_route": [
+    {
+      "label": "In Vitro",
+      "records": 2920,
+      "doi": 53
+    },
+    {
+      "label": "Gavage",
+      "records": 2466,
+      "doi": 17
+    },
+    {
+      "label": "Drinking Water",
+      "records": 1028,
+      "doi": 16
+    },
+    {
+      "label": "Gestation",
+      "records": 516,
+      "doi": 1
+    },
+    {
+      "label": "Gestation & Lactation",
+      "records": 437,
+      "doi": 2
+    },
+    {
+      "label": "Food",
+      "records": 98,
+      "doi": 1
+    },
+    {
+      "label": "Intratracheal Instillation",
+      "records": 15,
+      "doi": 1
+    },
+    {
+      "label": "IV Injection",
+      "records": 9,
+      "doi": 1
+    },
+    {
+      "label": "Inhalation",
+      "records": 7,
+      "doi": 1
+    },
+    {
+      "label": "Not reported / unmapped",
+      "records": 3,
+      "doi": 1
+    }
+  ],
+  "by_endpoint": [
+    {
+      "label": "Metabolism",
+      "records": 2037,
+      "doi": 49
+    },
+    {
+      "label": "Alimentary, Excretory",
+      "records": 1398,
+      "doi": 22
+    },
+    {
+      "label": "Immune",
+      "records": 1076,
+      "doi": 41
+    },
+    {
+      "label": "Cytotoxicity",
+      "records": 780,
+      "doi": 38
+    },
+    {
+      "label": "Fitness",
+      "records": 665,
+      "doi": 24
+    },
+    {
+      "label": "Cell Growth and Proliferation",
+      "records": 529,
+      "doi": 28
+    },
+    {
+      "label": "Circulatory",
+      "records": 332,
+      "doi": 11
+    },
+    {
+      "label": "Stress",
+      "records": 264,
+      "doi": 29
+    },
+    {
+      "label": "Cell Morphology and Structure",
+      "records": 137,
+      "doi": 13
+    },
+    {
+      "label": "Endocrine Signaling",
+      "records": 102,
+      "doi": 12
+    },
+    {
+      "label": "Microbiome",
+      "records": 81,
+      "doi": 4
+    },
+    {
+      "label": "Behavioral, Sensory, Neurological",
+      "records": 73,
+      "doi": 8
+    },
+    {
+      "label": "Respiratory",
+      "records": 25,
+      "doi": 5
+    }
+  ],
+  "by_quality_particle": [
+    {
+      "label": "Pass",
+      "records": 5714,
+      "doi": 45
+    },
+    {
+      "label": "Scoring Not Available",
+      "records": 1434,
+      "doi": 35
+    },
+    {
+      "label": "Fail",
+      "records": 351,
+      "doi": 3
+    }
+  ],
+  "by_quality_design": [
+    {
+      "label": "Pass",
+      "records": 5368,
+      "doi": 46
+    },
+    {
+      "label": "Scoring Not Available",
+      "records": 1434,
+      "doi": 35
+    },
+    {
+      "label": "Fail",
+      "records": 697,
+      "doi": 6
+    }
+  ],
+  "by_quality_risk": [
+    {
+      "label": "Fail",
+      "records": 4157,
+      "doi": 31
+    },
+    {
+      "label": "Pass",
+      "records": 1908,
+      "doi": 22
+    },
+    {
+      "label": "Scoring Not Available",
+      "records": 1434,
+      "doi": 35
+    }
+  ],
+  "stages": [
+    {
+      "key": "all",
+      "label": "All database records",
+      "records": 7499,
+      "doi": 78,
+      "polymers": [
+        {
+          "label": "PE",
+          "records": 602,
+          "doi": 7
+        },
+        {
+          "label": "PP",
+          "records": 776,
+          "doi": 5
+        },
+        {
+          "label": "PET",
+          "records": 0,
+          "doi": 0
+        }
+      ]
+    },
+    {
+      "key": "particle_only",
+      "label": "Particle only",
+      "records": 7281,
+      "doi": 77,
+      "polymers": [
+        {
+          "label": "PE",
+          "records": 561,
+          "doi": 6
+        },
+        {
+          "label": "PP",
+          "records": 740,
+          "doi": 5
+        },
+        {
+          "label": "PET",
+          "records": 0,
+          "doi": 0
+        }
+      ]
+    },
+    {
+      "key": "polymers",
+      "label": "PE / PP / PET",
+      "records": 1301,
+      "doi": 11,
+      "polymers": [
+        {
+          "label": "PE",
+          "records": 561,
+          "doi": 6
+        },
+        {
+          "label": "PP",
+          "records": 740,
+          "doi": 5
+        },
+        {
+          "label": "PET",
+          "records": 0,
+          "doi": 0
+        }
+      ]
+    },
+    {
+      "key": "size",
+      "label": "Representative length 20–1000 µm",
+      "records": 904,
+      "doi": 8,
+      "polymers": [
+        {
+          "label": "PE",
+          "records": 233,
+          "doi": 4
+        },
+        {
+          "label": "PP",
+          "records": 671,
+          "doi": 4
+        },
+        {
+          "label": "PET",
+          "records": 0,
+          "doi": 0
+        }
+      ]
+    },
+    {
+      "key": "ingestion",
+      "label": "In vivo ingestion (food/water/gavage)",
+      "records": 641,
+      "doi": 4,
+      "polymers": [
+        {
+          "label": "PE",
+          "records": 121,
+          "doi": 3
+        },
+        {
+          "label": "PP",
+          "records": 520,
+          "doi": 1
+        },
+        {
+          "label": "PET",
+          "records": 0,
+          "doi": 0
+        }
+      ]
+    },
+    {
+      "key": "quality",
+      "label": "All three ToMEx red flags = Pass",
+      "records": 98,
+      "doi": 1,
+      "polymers": [
+        {
+          "label": "PE",
+          "records": 98,
+          "doi": 1
+        },
+        {
+          "label": "PP",
+          "records": 0,
+          "doi": 0
+        },
+        {
+          "label": "PET",
+          "records": 0,
+          "doi": 0
+        }
+      ]
+    }
+  ]
+};
+</script>
 <script id="published-engine">
 const PUBLICATION = {
   doi:"10.1016/j.envpol.2023.121153",
@@ -178,8 +611,9 @@ $("ttl").addEventListener("click",()=>download("microplastic_demo.ttl",turtle(fi
 render();
 </script>
 <script>
-function setView(which){const pub=which==="published";$("published-view").hidden=!pub;$("demo-view").hidden=pub;$("publishedTab").classList.toggle("active",pub);$("demoTab").classList.toggle("active",!pub);$("publishedTab").setAttribute("aria-pressed",String(pub));$("demoTab").setAttribute("aria-pressed",String(!pub));}
+function setView(which){for(const [key,view,tab] of [["published","published-view","publishedTab"],["toxicity","toxicity-view","toxicityTab"],["demo","demo-view","demoTab"]]){const on=which===key;$(view).hidden=!on;$(tab).classList.toggle("active",on);$(tab).setAttribute("aria-pressed",String(on));}}
 $("publishedTab").addEventListener("click",()=>setView("published"));
+$("toxicityTab").addEventListener("click",()=>setView("toxicity"));
 $("demoTab").addEventListener("click",()=>setView("demo"));
 $("toDemo").addEventListener("click",()=>setView("demo"));
 function fmt(n){return new Intl.NumberFormat("en-US",{maximumFractionDigits:3}).format(n)}
@@ -198,6 +632,24 @@ $("pubJson").addEventListener("click",()=>{const scope=$("pubScope").value,metho
 $("pubTtl").addEventListener("click",()=>download("pham_2023_published_exposure.ttl",pubTurtle($("pubScope").value,$("pubMethod").value),"text/turtle"));
 $("templateCsv").addEventListener("click",()=>download("particle_input_template.csv","particle_id,sample_id,food_category,product_code,polymer,size_um,shape,analytical_method,identification_quality,source_doi,source_table_or_file,notes\n","text/csv"));
 pubRender();
+</script>
+<script>
+let toxStage=5;
+function toxRender(){
+ const s=TOMEX.stages[toxStage],total=TOMEX.snapshot.row_count, fmtCount=n=>new Intl.NumberFormat("en-US").format(n);
+ $("toxMetrics").innerHTML=card("ToMEx source rows",fmtCount(total),"111 fields · pinned dataset")+card("Source publications (DOI)",TOMEX.snapshot.distinct_doi,"Distinct DOI strings")+card("Retained candidate rows",fmtCount(s.records),"Selected screening stage")+card("Retained distinct DOI",s.doi,"Do not interpret records as independent studies");
+ $("toxLevels").innerHTML=TOMEX.stages.map((x,i)=>`<button class="level ${i===toxStage?"active":""}" aria-pressed="${i===toxStage}" data-stage="${i}"><div class="level-head"><span>${esc(x.label)}</span><span class="level-num">${fmtCount(x.records)} · ${x.doi} DOI</span></div><div class="track"><div class="fill" style="width:${100*x.records/total}%"></div></div></button>`).join("");
+ $("toxLevels").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{toxStage=Number(b.dataset.stage);toxRender()}));
+ $("toxStageCaption").textContent=s.label+" · only the three broad occurrence-relevant polymers shown. DOI counts across polymers can overlap.";
+ $("toxPolyRows").innerHTML=s.polymers.map(p=>`<tr><td><strong>${esc(p.label)}</strong></td><td>${fmtCount(p.records)}</td><td>${p.doi}</td></tr>`).join("");
+ $("toxBars").innerHTML=TOMEX.by_polymer.map(x=>`<div class="pub-bar"><span>${esc(x.label)}</span><div class="track"><div class="fill" style="width:${100*x.records/total}%"></div></div><b>${fmtCount(x.records)}</b></div>`).join("");
+ const model=TOMEX.by_model.map(x=>[x.label,fmtCount(x.records)+" rows"]);
+ const quality=[...model,["Polymer unknown / unmapped",fmtCount(TOMEX.missing.polymer_code)],["Shape unknown / unmapped",fmtCount(TOMEX.missing.shape_code)],["Representative length missing",fmtCount(TOMEX.missing.length_um)],["Extra identical rows retained",fmtCount(TOMEX.rows_identical_to_another)]];
+ $("toxQuality").innerHTML=quality.map(([k,v])=>`<div><b>${esc(k)}</b><span>${esc(v)}</span></div>`).join("");
+}
+$("toxExport").addEventListener("click",()=>download("tomex_2_screening_summary.json",JSON.stringify(TOMEX,null,2),"application/json"));
+toxRender();
+setView("toxicity");
 </script>
 </body>
 </html>
