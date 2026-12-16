@@ -57,3 +57,7 @@ The default view now contains real food-category aggregate estimates transcribed
 Row values are transcribed from the tables rather than narrative text, which has slight inconsistencies (e.g., deterministic soy sauce). Full-scope totals use reported text means; partial-scope sums use rounded table rows and are flagged approximate. No aggregation of individual-category 95th percentiles is performed.
 
 The actual data are **food-category exposure estimates, not measured individual-particle records or measured human doses**. The published view exposes aggregate JSON/RDF with article DOI and table provenance; no synthetic links or scientific toxicity coverage claims are included. A CSV header template specifies the next particle-level evidence inputs and is empty by design. The matching demo remains separate and explicitly synthetic.
+
+## v0.3 — ToMEx human-health toxicity snapshot and research pipeline
+
+A new view presents reproducible aggregate counts from ToMEx 2.0 Human Health's actual 7,499-row, 111-field app search snapshot, with 78 DOI strings. It distinguishes exploratory source screening from true exposure–toxicity matching. See `pipeline/RESEARCH_PROTOCOL.md`, `pipeline/ingest_tomex.py` and `pipeline/schema.sql`. The raw third-party RDS and local row-level SQLite data are not redistributed here; the pinned source-hash importer reconstructs the database locally. The scientific occurrence–toxicity match table remains empty until provenance-bearing joint food particle data have been obtained and validated.
