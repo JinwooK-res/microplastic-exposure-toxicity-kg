@@ -1,0 +1,180 @@
+{
+  "doi": "10.1016/j.envpol.2023.121153",
+  "url": "https://eco.korea.ac.kr/wp-content/uploads/2023/03/2023-04-EP-MPs_analysis_exposure.pdf",
+  "title": "Analysis of microplastics in various foods and assessment of aggregate human exposure via food consumption in Korea",
+  "year": 2023,
+  "records": [
+    {
+      "id": "P01",
+      "food": "Salt",
+      "origin": "measured",
+      "detN": 8.8,
+      "detG": 8.8e-7,
+      "mcN": 12.1,
+      "mcN95": 45.8,
+      "mcG": 0.0000033,
+      "mcG95": 0.000012
+    },
+    {
+      "id": "P02",
+      "food": "Soy sauce",
+      "origin": "measured",
+      "detN": 1.6,
+      "detG": 3.8e-7,
+      "mcN": 128,
+      "mcN95": 173,
+      "mcG": 0.000055,
+      "mcG95": 0.00007
+    },
+    {
+      "id": "P03",
+      "food": "Fish sauce",
+      "origin": "measured",
+      "detN": 1.1,
+      "detG": 7.6e-7,
+      "mcN": 10.4,
+      "mcN95": 25,
+      "mcG": 0.000021,
+      "mcG95": 0.000034
+    },
+    {
+      "id": "P04",
+      "food": "Salted seafood",
+      "origin": "measured",
+      "detN": 6.7,
+      "detG": 0.0000038,
+      "mcN": 7.6,
+      "mcN95": 26.4,
+      "mcG": 0.0000096,
+      "mcG95": 0.000037
+    },
+    {
+      "id": "P05",
+      "food": "Seaweed",
+      "origin": "measured",
+      "detN": 24.5,
+      "detG": 0.000022,
+      "mcN": 39.3,
+      "mcN95": 117,
+      "mcG": 0.000085,
+      "mcG95": 0.00033
+    },
+    {
+      "id": "P06",
+      "food": "Beer",
+      "origin": "measured",
+      "detN": 5.1,
+      "detG": 0.0000026,
+      "mcN": 4.3,
+      "mcN95": 7.6,
+      "mcG": 0.0000081,
+      "mcG95": 0.000031
+    },
+    {
+      "id": "P07",
+      "food": "Soda",
+      "origin": "measured",
+      "detN": 0.89,
+      "detG": 2.5e-7,
+      "mcN": 0.89,
+      "mcN95": 2.6,
+      "mcG": 7.9e-7,
+      "mcG95": 0.000003
+    },
+    {
+      "id": "P08",
+      "food": "Fruit drink",
+      "origin": "measured",
+      "detN": 6.8,
+      "detG": 0.0000014,
+      "mcN": 13.6,
+      "mcN95": 52.6,
+      "mcG": 0.0000085,
+      "mcG95": 0.000028
+    },
+    {
+      "id": "P09",
+      "food": "Bottled tea",
+      "origin": "measured",
+      "detN": 0.037,
+      "detG": 2e-8,
+      "mcN": 0.074,
+      "mcN95": 0.074,
+      "mcG": 5e-8,
+      "mcG95": 1.2e-7
+    },
+    {
+      "id": "P10",
+      "food": "Honey",
+      "origin": "measured",
+      "detN": 0.62,
+      "detG": 1.2e-7,
+      "mcN": 0.65,
+      "mcN95": 1.9,
+      "mcG": 5.8e-7,
+      "mcG95": 0.0000021
+    },
+    {
+      "id": "P11",
+      "food": "Shellfish",
+      "origin": "literature",
+      "detN": 16.8,
+      "detG": 0.000016,
+      "mcN": 23.5,
+      "mcN95": 86.7,
+      "mcG": 0.000023,
+      "mcG95": 0.000084
+    },
+    {
+      "id": "P12",
+      "food": "Fish",
+      "origin": "literature",
+      "detN": 146.5,
+      "detG": 0.00009,
+      "mcN": 145,
+      "mcN95": 534,
+      "mcG": 0.000091,
+      "mcG95": 0.00033
+    },
+    {
+      "id": "P13",
+      "food": "Water",
+      "origin": "literature",
+      "detN": 0.38,
+      "detG": 5.5e-7,
+      "mcN": 0.38,
+      "mcN95": 0.82,
+      "mcG": 5.8e-7,
+      "mcG95": 0.0000014
+    }
+  ],
+  "fullMeans": {
+    "det": {
+      "number": 219.8,
+      "massG": 0.0001399
+    },
+    "mc": {
+      "number": 385.8,
+      "massG": 0.0003056,
+      "number95": 1073.4,
+      "massG95": 0.0009626
+    }
+  },
+  "granularity": "food-category aggregate",
+  "units": {
+    "detN": "particles/week/person",
+    "detG": "g/week/person",
+    "mcN": "particles/week/person",
+    "mcN95": "particles/week/person",
+    "mcG": "g/week/person",
+    "mcG95": "g/week/person"
+  },
+  "provenance": {
+    "categoryDeterministic": "Table 1",
+    "categoryMonteCarlo": "Table 2",
+    "aggregateMeans": "Section 3.5.3",
+    "originClassification": "Sections 2.5.3 and 3.5.3"
+  },
+  "particleLevel": false,
+  "synthetic": false
+}
