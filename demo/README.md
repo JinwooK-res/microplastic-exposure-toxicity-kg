@@ -82,3 +82,13 @@ node validate.mjs
 ```
 
 Weighted conditional coverage = matched weight / evaluable weight. Full-scenario lower and upper identification bounds = matched weight / total, and (matched + indeterminate weight) / total. Distinguish bounds from confidence intervals and never interpret coverage as health risk. Count- and mass-based weights are never pooled. Missing weight invalidates that weighted denominator. Browser controls only recompute using the pre-screened fixed illustrative profile library; arbitrary new profiles are supported via local Python, not by redistributing the ToMEx rows. For empirical use, curate sources and validate rule thresholds with experts, then use `--mode real --confirm-joint-nonoverlap`. The primary scientific route interpretation is direct; the broader proxy route is a sensitivity case and the illustrative demo default.
+
+## v0.5 RDF knowledge graph
+A private, deterministic N-Triples graph has been generated from the pinned ToMEx
+snapshot and published exposure summaries. 165,274 triples; 7,499 source rows;
+78 toxicity DOI; 26 published estimates; 690 explicitly synthetic candidate
+pairs. Five query results passed identifier/value parity. The graph page
+visualizes only aggregate grouping counts and verified query presets.
+See pipeline/KG_GUIDE.md, kg_build.py, kg_query.py, queries/, kg_ontology.ttl,
+and kg_shapes.ttl. Independent RDF syntax validation passed; complete SPARQL
+and SHACL engines remain future work.
