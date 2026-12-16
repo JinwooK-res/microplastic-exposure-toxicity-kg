@@ -61,3 +61,24 @@ The actual data are **food-category exposure estimates, not measured individual-
 ## v0.3 — ToMEx human-health toxicity snapshot and research pipeline
 
 A new view presents reproducible aggregate counts from ToMEx 2.0 Human Health's actual 7,499-row, 111-field app search snapshot, with 78 DOI strings. It distinguishes exploratory source screening from true exposure–toxicity matching. See `pipeline/RESEARCH_PROTOCOL.md`, `pipeline/ingest_tomex.py` and `pipeline/schema.sql`. The raw third-party RDS and local row-level SQLite data are not redistributed here; the pinned source-hash importer reconstructs the database locally. The scientific occurrence–toxicity match table remains empty until provenance-bearing joint food particle data have been obtained and validated.
+
+## v0.4 — weighted evidence coverage engine (EWTEC prototype)
+
+The new EWTEC view uses **fictional jointly specified exposure profiles and editable hypothetical number/mass weights**, screened locally against the actual pinned ToMEx snapshot. It exposes aggregate candidate/possible DOI counts, not raw ToMEx rows. The real published food-category and ToMEx census views remain separate. No empirical dietary evidence coverage or risk estimate has been calculated.
+
+- `pipeline/MATERIALS_AND_METHODS_DRAFT.md`: prospective manuscript methods (including identification bounds, uncertainty and validation).
+- `pipeline/coverage_engine.py`: arbitrary-profile CLI, tri-state pair and profile logic, whole-stratum size containment, quality and route options, DOI minimum, independent exposure weights and missing-denominator checks.
+- `data/joint_profile_template.csv`: blank input contract for validated, nonoverlapping joint strata (single population/scenario). Do not transform food-category marginals into joint profiles.
+- `data/synthetic_joint_profiles.csv`: explicitly fictional profile data and independent hypothetical number/mass weights.
+- `data/coverage_demo_matrix.json`: aggregate 128-rule-combination fixture matrix derived from actual pinned ToMEx data, no raw row identifiers or DOI lists.
+
+From the demo directory:
+```bash
+python pipeline/test_coverage_engine.py
+python pipeline/coverage_engine.py --db pipeline/private/tomex2.sqlite --profiles data/synthetic_joint_profiles.csv --mode synthetic --out pipeline/private/synthetic_result.json
+# In a separate output path, recreate aggregate demo matrix
+python pipeline/coverage_engine.py --db pipeline/private/tomex2.sqlite --profiles data/synthetic_joint_profiles.csv --mode synthetic --demo-matrix --out pipeline/private/coverage_demo_matrix.json
+node validate.mjs
+```
+
+Weighted conditional coverage = matched weight / evaluable weight. Full-scenario lower and upper identification bounds = matched weight / total, and (matched + indeterminate weight) / total. Distinguish bounds from confidence intervals and never interpret coverage as health risk. Count- and mass-based weights are never pooled. Missing weight invalidates that weighted denominator. Browser controls only recompute using the pre-screened fixed illustrative profile library; arbitrary new profiles are supported via local Python, not by redistributing the ToMEx rows. For empirical use, curate sources and validate rule thresholds with experts, then use `--mode real --confirm-joint-nonoverlap`. The primary scientific route interpretation is direct; the broader proxy route is a sensitivity case and the illustrative demo default.
