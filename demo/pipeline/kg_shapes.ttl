@@ -1,0 +1,23 @@
+@prefix mp: <https://example.org/mp-evidence/vocab/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+mp:ToxicityRecordShape a sh:NodeShape ;
+  sh:targetClass mp:ToxicityEvidenceRecord ;
+  sh:property [ sh:path mp:sourceRow ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path mp:reportedBy ; sh:class mp:ToxicityStudy ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:class mp:SourceSnapshot ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path mp:polymerGroup ; sh:class mp:PolymerGroup ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path mp:routeScope ; sh:class mp:RouteScope ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path mp:representativeLengthUm ; sh:datatype xsd:double ; sh:minExclusive 0 ; sh:maxCount 1 ] .
+mp:PublishedEstimateShape a sh:NodeShape ;
+  sh:targetClass mp:PublishedExposureEstimate ;
+  sh:property [ sh:path mp:foodCategory ; sh:class mp:FoodCategory ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path mp:method ; sh:in ("deterministic" "monte_carlo") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path mp:numberPerPersonWeek ; sh:datatype xsd:double ; sh:minInclusive 0 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path mp:massGPerPersonWeek ; sh:datatype xsd:double ; sh:minInclusive 0 ; sh:minCount 1 ; sh:maxCount 1 ] .
+mp:AssessmentShape a sh:NodeShape ;
+  sh:targetClass mp:MatchAssessment ;
+  sh:property [ sh:path mp:assessesProfile ; sh:class mp:SyntheticJointProfile ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path mp:usesRuleset ; sh:class mp:ScreeningRuleset ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path mp:candidateEvidence ; sh:class mp:ToxicityEvidenceRecord ] .
