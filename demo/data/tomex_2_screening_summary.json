@@ -1,0 +1,408 @@
+{
+  "snapshot": {
+    "id": "tomex2-search-9a368e96e557",
+    "blob_sha": "9a368e96e5575d4657a3b771b5bacb2b5540744c",
+    "sha256": "b260ba97ec960fea5e905279425b99b75ae2e713597c85220464d0a572617a62",
+    "source_url": "https://github.com/SCCWRP/ToMEx_HumanHealth/blob/main/human_search_tomex2.RDS",
+    "paper_doi": "10.1186/s43591-025-00145-6",
+    "row_count": 7499,
+    "field_count": 111,
+    "distinct_doi": 78
+  },
+  "grain": "One ToMEx app evidence row; not an independent experiment or study",
+  "screening_scope": "Provisional candidate search only; no food-particle matching; no risk or effect inference",
+  "quality_note": "Three source red criteria Pass flags are combined only as a screening proxy; not independent study validation or suitability for a regulatory threshold",
+  "rows_identical_to_another": 592,
+  "duplicates_policy": "Retain; a full-row duplicate need not establish duplicate scientific observation",
+  "missing": {
+    "polymer_code": 6,
+    "shape_code": 411,
+    "length_um": 33
+  },
+  "by_polymer": [
+    {
+      "label": "PS",
+      "records": 5823,
+      "doi": 66
+    },
+    {
+      "label": "PP",
+      "records": 776,
+      "doi": 5
+    },
+    {
+      "label": "PE",
+      "records": 602,
+      "doi": 7
+    },
+    {
+      "label": "PVC",
+      "records": 136,
+      "doi": 4
+    },
+    {
+      "label": "PMMA",
+      "records": 91,
+      "doi": 3
+    },
+    {
+      "label": "PA",
+      "records": 50,
+      "doi": 2
+    },
+    {
+      "label": "PU",
+      "records": 10,
+      "doi": 1
+    },
+    {
+      "label": "Not reported / unmapped",
+      "records": 6,
+      "doi": 1
+    },
+    {
+      "label": "TR",
+      "records": 5,
+      "doi": 1
+    }
+  ],
+  "by_shape": [
+    {
+      "label": "sphere",
+      "records": 5701,
+      "doi": 59
+    },
+    {
+      "label": "fragment",
+      "records": 1387,
+      "doi": 10
+    },
+    {
+      "label": "Not reported / unmapped",
+      "records": 411,
+      "doi": 10
+    }
+  ],
+  "by_model": [
+    {
+      "label": "In Vivo",
+      "records": 4579,
+      "doi": 37
+    },
+    {
+      "label": "In Vitro",
+      "records": 2920,
+      "doi": 53
+    }
+  ],
+  "by_route": [
+    {
+      "label": "In Vitro",
+      "records": 2920,
+      "doi": 53
+    },
+    {
+      "label": "Gavage",
+      "records": 2466,
+      "doi": 17
+    },
+    {
+      "label": "Drinking Water",
+      "records": 1028,
+      "doi": 16
+    },
+    {
+      "label": "Gestation",
+      "records": 516,
+      "doi": 1
+    },
+    {
+      "label": "Gestation & Lactation",
+      "records": 437,
+      "doi": 2
+    },
+    {
+      "label": "Food",
+      "records": 98,
+      "doi": 1
+    },
+    {
+      "label": "Intratracheal Instillation",
+      "records": 15,
+      "doi": 1
+    },
+    {
+      "label": "IV Injection",
+      "records": 9,
+      "doi": 1
+    },
+    {
+      "label": "Inhalation",
+      "records": 7,
+      "doi": 1
+    },
+    {
+      "label": "Not reported / unmapped",
+      "records": 3,
+      "doi": 1
+    }
+  ],
+  "by_endpoint": [
+    {
+      "label": "Metabolism",
+      "records": 2037,
+      "doi": 49
+    },
+    {
+      "label": "Alimentary, Excretory",
+      "records": 1398,
+      "doi": 22
+    },
+    {
+      "label": "Immune",
+      "records": 1076,
+      "doi": 41
+    },
+    {
+      "label": "Cytotoxicity",
+      "records": 780,
+      "doi": 38
+    },
+    {
+      "label": "Fitness",
+      "records": 665,
+      "doi": 24
+    },
+    {
+      "label": "Cell Growth and Proliferation",
+      "records": 529,
+      "doi": 28
+    },
+    {
+      "label": "Circulatory",
+      "records": 332,
+      "doi": 11
+    },
+    {
+      "label": "Stress",
+      "records": 264,
+      "doi": 29
+    },
+    {
+      "label": "Cell Morphology and Structure",
+      "records": 137,
+      "doi": 13
+    },
+    {
+      "label": "Endocrine Signaling",
+      "records": 102,
+      "doi": 12
+    },
+    {
+      "label": "Microbiome",
+      "records": 81,
+      "doi": 4
+    },
+    {
+      "label": "Behavioral, Sensory, Neurological",
+      "records": 73,
+      "doi": 8
+    },
+    {
+      "label": "Respiratory",
+      "records": 25,
+      "doi": 5
+    }
+  ],
+  "by_quality_particle": [
+    {
+      "label": "Pass",
+      "records": 5714,
+      "doi": 45
+    },
+    {
+      "label": "Scoring Not Available",
+      "records": 1434,
+      "doi": 35
+    },
+    {
+      "label": "Fail",
+      "records": 351,
+      "doi": 3
+    }
+  ],
+  "by_quality_design": [
+    {
+      "label": "Pass",
+      "records": 5368,
+      "doi": 46
+    },
+    {
+      "label": "Scoring Not Available",
+      "records": 1434,
+      "doi": 35
+    },
+    {
+      "label": "Fail",
+      "records": 697,
+      "doi": 6
+    }
+  ],
+  "by_quality_risk": [
+    {
+      "label": "Fail",
+      "records": 4157,
+      "doi": 31
+    },
+    {
+      "label": "Pass",
+      "records": 1908,
+      "doi": 22
+    },
+    {
+      "label": "Scoring Not Available",
+      "records": 1434,
+      "doi": 35
+    }
+  ],
+  "stages": [
+    {
+      "key": "all",
+      "label": "All database records",
+      "records": 7499,
+      "doi": 78,
+      "polymers": [
+        {
+          "label": "PE",
+          "records": 602,
+          "doi": 7
+        },
+        {
+          "label": "PP",
+          "records": 776,
+          "doi": 5
+        },
+        {
+          "label": "PET",
+          "records": 0,
+          "doi": 0
+        }
+      ]
+    },
+    {
+      "key": "particle_only",
+      "label": "Particle only",
+      "records": 7281,
+      "doi": 77,
+      "polymers": [
+        {
+          "label": "PE",
+          "records": 561,
+          "doi": 6
+        },
+        {
+          "label": "PP",
+          "records": 740,
+          "doi": 5
+        },
+        {
+          "label": "PET",
+          "records": 0,
+          "doi": 0
+        }
+      ]
+    },
+    {
+      "key": "polymers",
+      "label": "PE / PP / PET",
+      "records": 1301,
+      "doi": 11,
+      "polymers": [
+        {
+          "label": "PE",
+          "records": 561,
+          "doi": 6
+        },
+        {
+          "label": "PP",
+          "records": 740,
+          "doi": 5
+        },
+        {
+          "label": "PET",
+          "records": 0,
+          "doi": 0
+        }
+      ]
+    },
+    {
+      "key": "size",
+      "label": "Representative length 20–1000 µm",
+      "records": 904,
+      "doi": 8,
+      "polymers": [
+        {
+          "label": "PE",
+          "records": 233,
+          "doi": 4
+        },
+        {
+          "label": "PP",
+          "records": 671,
+          "doi": 4
+        },
+        {
+          "label": "PET",
+          "records": 0,
+          "doi": 0
+        }
+      ]
+    },
+    {
+      "key": "ingestion",
+      "label": "In vivo ingestion (food/water/gavage)",
+      "records": 641,
+      "doi": 4,
+      "polymers": [
+        {
+          "label": "PE",
+          "records": 121,
+          "doi": 3
+        },
+        {
+          "label": "PP",
+          "records": 520,
+          "doi": 1
+        },
+        {
+          "label": "PET",
+          "records": 0,
+          "doi": 0
+        }
+      ]
+    },
+    {
+      "key": "quality",
+      "label": "All three ToMEx red flags = Pass",
+      "records": 98,
+      "doi": 1,
+      "polymers": [
+        {
+          "label": "PE",
+          "records": 98,
+          "doi": 1
+        },
+        {
+          "label": "PP",
+          "records": 0,
+          "doi": 0
+        },
+        {
+          "label": "PET",
+          "records": 0,
+          "doi": 0
+        }
+      ]
+    }
+  ]
+}
