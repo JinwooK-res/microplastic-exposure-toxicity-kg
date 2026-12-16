@@ -1,0 +1,9 @@
+PREFIX mp: <https://example.org/mp-evidence/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT DISTINCT ?estimate ?food ?method ?number ?mass WHERE {
+  ?estimate rdf:type mp:PublishedExposureEstimate .
+  ?estimate mp:foodCategory ?food .
+  ?estimate mp:method ?method .
+  ?estimate mp:numberPerPersonWeek ?number .
+  ?estimate mp:massGPerPersonWeek ?mass .
+}
