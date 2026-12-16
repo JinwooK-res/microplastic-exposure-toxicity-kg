@@ -53,3 +53,26 @@ assert.equal(evaluate('TOMEX.stages[5].polymers.find(r=>r.label==="PE").records'
 assert.equal(evaluate('TOMEX.missing.length_um'),33);
 assert.ok(evaluate('TOMEX.screening_scope.includes("no food-particle matching")'));
 console.log('PASS — ToMEx aggregate census and candidate stages, independent model count verification, no false matches.');
+const ewtecData=fs.readFileSync(new URL('./coverage-data.js',import.meta.url),'utf8');
+const ewtecCode=fs.readFileSync(new URL('./coverage.js',import.meta.url),'utf8');
+vm.runInContext(ewtecData,context);vm.runInContext(ewtecCode,context);
+assert.equal(evaluate('EWTEC_DATA.synthetic_occurrence'),true);
+assert.equal(evaluate('Object.keys(EWTEC_DATA.scenarios).length'),128);
+const dataMatrix=JSON.parse(evaluate('JSON.stringify(EWTEC_DATA)'));
+assert.deepEqual(dataMatrix,JSON.parse(fs.readFileSync(new URL('./data/coverage_demo_matrix.json',import.meta.url),'utf8')));
+let combinations=0;
+for(const scenario of Object.values(dataMatrix.scenarios)){
+  for(let j=0;j<3;j++){
+    const weights=dataMatrix.profiles.map(p=>j===0?p.weight_particles_week:j===1?p.weight_ug_week:1);
+    const result=JSON.parse(evaluate('JSON.stringify(ewtecCalc('+JSON.stringify(scenario.assessment)+','+JSON.stringify(weights)+'))'));
+    const vals=[result.conditional,result.lower,result.upper,result.indeterminate_share];
+    for(let k=0;k<4;k++)assert.ok(vals[k]===null&&scenario.reference[j][k]===null||Math.abs(vals[k]-scenario.reference[j][k])<1e-12);
+    combinations++;
+  }
+}
+assert.equal(evaluate('ewtecCalc([["matched"]],[null]).available'),false);
+assert.equal(evaluate('ewtecCalc([["matched"]],[0]).conditional'),null);
+assert.equal(evaluate('ewtecCalc([["indeterminate"]],[5]).conditional'),null);
+assert.equal(evaluate('ewtecCalc([["indeterminate"]],[5]).upper'),1);
+assert.ok(html.includes('id="coverage-view"')&&html.includes('coverageTab'));
+console.log('PASS — EWTEC browser/Python metric parity on '+combinations+' rule/weight combinations; missing and zero denominator handling.');
