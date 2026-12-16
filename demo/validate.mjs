@@ -40,3 +40,16 @@ assert.equal(evaluate('pubTurtle("measured","det").includes("mp:particleLevel fa
 assert.equal(evaluate('pubTurtle("all","mc").includes("mp:demoMatches")'),false);
 assert.equal(evaluate('pubTurtle("all","mc").includes("mp:categoryP95ParticlesPerWeek")'),true);
 console.log('PASS — paper record counts, scope, published totals, units, provenance, and separation of published aggregates from synthetic matching.');
+const toxData = html.match(/<script id="tox-data">([\s\S]*?)<\/script>/)[1];
+vm.runInContext(toxData, context);
+assert.equal(evaluate('TOMEX.snapshot.row_count'),7499);
+assert.equal(evaluate('TOMEX.snapshot.field_count'),111);
+assert.equal(evaluate('TOMEX.snapshot.distinct_doi'),78);
+assert.equal(evaluate('JSON.stringify(TOMEX.stages.map(s=>[s.records,s.doi]))'),'[[7499,78],[7281,77],[1301,11],[904,8],[641,4],[98,1]]');
+assert.equal(evaluate('TOMEX.by_polymer.reduce((s,r)=>s+r.records,0)'),7499);
+assert.equal(evaluate('TOMEX.by_model.find(r=>r.label==="In Vivo").records'),4579);
+assert.equal(evaluate('TOMEX.by_model.find(r=>r.label==="In Vitro").records'),2920);
+assert.equal(evaluate('TOMEX.stages[5].polymers.find(r=>r.label==="PE").records'),98);
+assert.equal(evaluate('TOMEX.missing.length_um'),33);
+assert.ok(evaluate('TOMEX.screening_scope.includes("no food-particle matching")'));
+console.log('PASS — ToMEx aggregate census and candidate stages, independent model count verification, no false matches.');
