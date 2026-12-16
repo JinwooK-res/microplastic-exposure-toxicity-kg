@@ -1,0 +1,122 @@
+@prefix mp: <https://example.org/microplastic-evidence/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+# Published food-category exposure estimates, not individual particles.
+mp:pham2023 a mp:Publication ; dct:identifier "10.1016/j.envpol.2023.121153" ; dct:source <https://eco.korea.ac.kr/wp-content/uploads/2023/03/2023-04-EP-MPs_analysis_exposure.pdf> .
+mp:P01_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Salt" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 8.8 ;
+  mp:meanGramsPerWeek 8.8e-7 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
+mp:P02_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Soy sauce" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 1.6 ;
+  mp:meanGramsPerWeek 3.8e-7 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
+mp:P03_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Fish sauce" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 1.1 ;
+  mp:meanGramsPerWeek 7.6e-7 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
+mp:P04_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Salted seafood" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 6.7 ;
+  mp:meanGramsPerWeek 0.0000038 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
+mp:P05_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Seaweed" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 24.5 ;
+  mp:meanGramsPerWeek 0.000022 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
+mp:P06_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Beer" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 5.1 ;
+  mp:meanGramsPerWeek 0.0000026 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
+mp:P07_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Soda" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 0.89 ;
+  mp:meanGramsPerWeek 2.5e-7 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
+mp:P08_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Fruit drink" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 6.8 ;
+  mp:meanGramsPerWeek 0.0000014 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
+mp:P09_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Bottled tea" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 0.037 ;
+  mp:meanGramsPerWeek 2e-8 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
+mp:P10_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Honey" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 0.62 ;
+  mp:meanGramsPerWeek 1.2e-7 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
+mp:P11_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Shellfish" ;
+  mp:inputOrigin "literature" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 16.8 ;
+  mp:meanGramsPerWeek 0.000016 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
+mp:P12_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Fish" ;
+  mp:inputOrigin "literature" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 146.5 ;
+  mp:meanGramsPerWeek 0.00009 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
+mp:P13_det a mp:FoodCategoryExposureEstimate ;
+  mp:food "Water" ;
+  mp:inputOrigin "literature" ;
+  mp:method "Deterministic" ;
+  mp:meanParticlesPerWeek 0.38 ;
+  mp:meanGramsPerWeek 5.5e-7 ;
+  mp:table "Table 1" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 .
