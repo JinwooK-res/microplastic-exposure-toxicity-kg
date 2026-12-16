@@ -1,0 +1,148 @@
+@prefix mp: <https://example.org/microplastic-evidence/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+# Published food-category exposure estimates, not individual particles.
+mp:pham2023 a mp:Publication ; dct:identifier "10.1016/j.envpol.2023.121153" ; dct:source <https://eco.korea.ac.kr/wp-content/uploads/2023/03/2023-04-EP-MPs_analysis_exposure.pdf> .
+mp:P01_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Salt" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 12.1 ;
+  mp:meanGramsPerWeek 0.0000033 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 45.8 ;
+  mp:categoryP95GramsPerWeek 0.000012 .
+mp:P02_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Soy sauce" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 128 ;
+  mp:meanGramsPerWeek 0.000055 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 173 ;
+  mp:categoryP95GramsPerWeek 0.00007 .
+mp:P03_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Fish sauce" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 10.4 ;
+  mp:meanGramsPerWeek 0.000021 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 25 ;
+  mp:categoryP95GramsPerWeek 0.000034 .
+mp:P04_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Salted seafood" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 7.6 ;
+  mp:meanGramsPerWeek 0.0000096 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 26.4 ;
+  mp:categoryP95GramsPerWeek 0.000037 .
+mp:P05_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Seaweed" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 39.3 ;
+  mp:meanGramsPerWeek 0.000085 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 117 ;
+  mp:categoryP95GramsPerWeek 0.00033 .
+mp:P06_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Beer" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 4.3 ;
+  mp:meanGramsPerWeek 0.0000081 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 7.6 ;
+  mp:categoryP95GramsPerWeek 0.000031 .
+mp:P07_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Soda" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 0.89 ;
+  mp:meanGramsPerWeek 7.9e-7 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 2.6 ;
+  mp:categoryP95GramsPerWeek 0.000003 .
+mp:P08_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Fruit drink" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 13.6 ;
+  mp:meanGramsPerWeek 0.0000085 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 52.6 ;
+  mp:categoryP95GramsPerWeek 0.000028 .
+mp:P09_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Bottled tea" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 0.074 ;
+  mp:meanGramsPerWeek 5e-8 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 0.074 ;
+  mp:categoryP95GramsPerWeek 1.2e-7 .
+mp:P10_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Honey" ;
+  mp:inputOrigin "measured" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 0.65 ;
+  mp:meanGramsPerWeek 5.8e-7 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 1.9 ;
+  mp:categoryP95GramsPerWeek 0.0000021 .
+mp:P11_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Shellfish" ;
+  mp:inputOrigin "literature" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 23.5 ;
+  mp:meanGramsPerWeek 0.000023 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 86.7 ;
+  mp:categoryP95GramsPerWeek 0.000084 .
+mp:P12_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Fish" ;
+  mp:inputOrigin "literature" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 145 ;
+  mp:meanGramsPerWeek 0.000091 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 534 ;
+  mp:categoryP95GramsPerWeek 0.00033 .
+mp:P13_mc a mp:FoodCategoryExposureEstimate ;
+  mp:food "Water" ;
+  mp:inputOrigin "literature" ;
+  mp:method "Monte Carlo" ;
+  mp:meanParticlesPerWeek 0.38 ;
+  mp:meanGramsPerWeek 5.8e-7 ;
+  mp:table "Table 2" ;
+  mp:particleLevel false ;
+  dct:source mp:pham2023 ;
+  mp:categoryP95ParticlesPerWeek 0.82 ;
+  mp:categoryP95GramsPerWeek 0.0000014 .
